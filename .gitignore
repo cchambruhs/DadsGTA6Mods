@@ -1,0 +1,11 @@
+.env
+.env.*
+.obsidian/
+private/
+staging/
+dist/
+*.zip
+*.7z
+*.rar
+*.log
+__pycache__/
