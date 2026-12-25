@@ -22,7 +22,11 @@ See [installation and troubleshooting](docs/INSTALLATION.md) for details.
 
 ## What's different about Dad's builds?
 
-Each published mod will list its upstream source, Dad's changes, supported versions, dependencies, credits, and known issues. Where redistribution isn't permitted, only original additions or authorized patches will be provided.
+**Original creators get credit first.** Dad's builds identify the original mod, its creator(s), the official source link, the exact upstream version, and applicable licenses. Dad is credited only for the modifications he actually made; contributions from anyone else are attributed separately.
+
+Every mod page and release includes a **Dad's Improvements** section listing the original behavior, the specific change, its benefit, and verification status. Unimplemented ideas and untested claims are clearly marked, not presented as finished upgrades.
+
+See the [mod catalog](mods/README.md) for creator credits and upgrade lists, and the [attribution policy](docs/THIRD_PARTY.md) for redistribution rules. Where redistribution isn't permitted, only original additions or authorized patches will be provided.
 
 ## Contribute
 
