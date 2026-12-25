@@ -9,3 +9,11 @@ Distribute only content created by contributors or for which public redistributi
 - Unknown license or conflicting terms: hold the package until resolved.
 
 A repository-wide license does not grant rights to third-party material.
+
+## Attribution standard
+
+Place credits near the top of each mod README, in the catalog, and in the GitHub release description. Include the same credits and all required notices in the download archive.
+
+For every reused component record its name, original creator(s) or credited handle, official source link, exact baseline version, license and redistribution evidence. Give separate credit to contributors and asset creators. Credit Caleb "Dad" Chambers only for documented work he actually performed.
+
+An adaptation is not a claim of original authorship. If the creator or license cannot be verified, keep the candidate unpublished; attribution alone does not grant permission to redistribute.
